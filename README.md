@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi there 👋
 
-<!--
-**aastha-31-builds/aastha-31-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+🌱 I'm a beginner exploring the world of technology and coding.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 My goal is to learn new skills, build projects, and grow as a developer.
+
+📚 Currently learning and improving step by step.
+
+💻 I'm excited to start my coding journey and share my progress here.
+
+✨ This is just the beginning!
+
+Thanks for visiting my profile 😊
